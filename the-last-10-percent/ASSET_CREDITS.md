@@ -1,0 +1,7 @@
+# Asset credits
+
+The street uses 12 [Poly Haven](https://polyhaven.com/) CC0 assets, 10 [Kenney](https://kenney.nl/) CC0 vehicle GLBs/textures (Car Kit 3.1 via OpenGameArt & Starter Kit Racing via GitHub), 2 [Poly Pizza](https://poly.pizza/) CC-BY 3.0 vehicle GLBs (City Bus by Poly by Google, Vespa Scooter by Jasmine Roberts), and 38 offline-generated character voice clips via [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0). The file-by-file [manifest](ASSET_MANIFEST.json) records the source, author, license, path and byte size. [Third-party licenses](THIRD_PARTY_LICENSES.md) lists each credited artist and model.
+
+The polished urban district reuses photographic asphalt, plaster, concrete, brick and rust materials, the Shanghai Bund HDR environment, shutter, crate, chair, potted plant and kettle models, plus three trimmed apartment facade modules. Facade JPEGs are recompressed, and the plant mesh is reduced. Signs, Indian auto-rickshaw bodywork, NPCs, 3D smartphone, architecture, rain particles, and synthesized SFX are project work.
+
+Run `npm run assets` to restore missing Poly Haven files with Python 3, requests, Pillow and Node installed. Run `python scripts/acquire_vehicles.py` to restore vehicle GLBs, `python scripts/audio_assets.py` to regenerate SFX WAVs, and `python scripts/generate_dialogue.py` to regenerate Kokoro TTS dialogue MP3s. The game reads only local assets.

@@ -1,0 +1,16 @@
+#panel{position:fixed;z-index:5;right:5%;top:50%;transform:translateY(-50%);width:min(370px,90vw);max-height:91dvh;overflow:auto;background:#0e1b21f2;border:1px solid #5f7575;border-top:3px solid #ffc063;border-radius:6px;padding:24px;box-shadow:0 18px 64px #04090cb3}
+#panel.ended{left:50%;right:auto;transform:translate(-50%,-50%);width:min(440px,92vw)}
+#panel h2{font:600 28px/1.15 Georgia,serif;margin:10px 0 15px}
+#panel p{font-size:15px;margin:12px 0 18px;color:#dce4de}
+#panel-caption,#phone-status{font:600 11px/1.5 Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:#ffbd64}
+#phone-status{text-align:right;color:#cad8d3;padding-bottom:12px;margin-bottom:17px;border-bottom:1px solid #566965}
+#panel button,#again{background:#21363c;color:#eff2e9;border:1px solid #607573;padding:11px 14px;font:600 14px/1.3 Arial,sans-serif;border-radius:4px}
+#panel-content>button{margin:4px 6px 0 0}
+#panel button:hover:enabled,#again:hover{background:#345056}
+#panel button:disabled{opacity:.5;cursor:default}
+#panel button[data-action=buy],#panel button[data-action=restart]{background:#ffb43f;color:#182025}
+#panel dl div{display:flex;justify-content:space-between;border-bottom:1px solid #566965;padding:7px 0}
+#panel dd{font-variant-numeric:tabular-nums;font-weight:bold}
+#again{margin-left:8px}
+body.overlay .keys,body.overlay .dot,body.overlay #prompt{display:none}
+#panel h2:focus{outline:none}

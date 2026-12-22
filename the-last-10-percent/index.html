@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#081018"><link rel="icon" href="data:,"><title>THE LAST 10% · Cinematic Night Walk</title></head><body>
+<canvas id="street" aria-label="First-person night street"></canvas><div class="shade"></div>
+<header><div class="identity"><i class="mark"></i> LAST LIGHT <span>/</span> INTERACTIVE</div><button id="settings" title="Settings" aria-label="Settings">⚙</button></header>
+<main id="menu"><div class="chapter"><i></i> A CINEMATIC FIRST-PERSON NIGHT WALK</div><h1>THE LAST<br><em>10<span>%</span></em></h1><p id="premise">10:30 PM · ₹50 cash · 10% battery.<br>Navigate Shanti Nagar’s night streets and find your way home.</p>
+<button id="start" disabled>Loading district <b>→</b></button><button id="again" hidden>Restart walk</button><div id="load" role="status">Preparing streets…</div></main>
+<section id="place"><span>LOCATION &nbsp; / &nbsp; 01</span><strong>Shanti Nagar</strong><small>INDIA &nbsp; • &nbsp; 22:30 IST</small></section>
+<footer><div><i class="signal"></i> NIGHT WALK <span>/</span> SHANTI NAGAR</div><div>OPEN WORLD EDITION</div></footer>
+
+<section id="cinematic-ui" hidden>
+  <div id="cinematic-fade"></div>
+  <div id="cinematic-bars"><div class="bar top"></div><div class="bar bottom"></div></div>
+  <div id="cinematic-objective"><span>OBJECTIVE</span><strong>GET HOME</strong></div>
+  <button id="skip-cinematic">Skip Intro [Space]</button>
+</section>
+
+<section id="hud" hidden>
+  <div class="label" id="resources"></div>
+  <div class="objective-tag">OBJECTIVE · GET HOME</div>
+  <div class="dot"></div>
+  <div id="prompt"></div>
+  <div id="phone-hint" hidden>Click on phone screen · [1-6] quick apps · [P] lower phone</div>
+  <div class="keys">WASD walk · Shift sprint · Mouse look · E interact · P phone · Esc pause</div>
+</section>
+
+<div id="subtitle" role="status" aria-live="polite" hidden></div>
+
+<section id="panel" aria-labelledby="panel-title" role="dialog" hidden><div id="phone-status"></div><div id="panel-caption"></div><h2 id="panel-title" tabindex="-1"></h2><div id="panel-content"></div></section>
+
+<dialog id="options"><div class="chapter">PREFERENCES</div><h2>Street settings</h2><label>Graphics quality<select id="quality"><option>Low</option><option>Medium</option><option selected>High</option><option>Ultra</option></select></label><label>Reduce motion<input type="checkbox" id="motion"></label><label>Mute audio<input type="checkbox" id="mute"></label><p>Assets by Poly Haven (CC0) &amp; Kokoro TTS (Apache-2.0)</p><button id="close">Done</button></dialog>
+<script type="module" src="./src/main.ts"></script></body></html>

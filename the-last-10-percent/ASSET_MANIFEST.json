@@ -1,0 +1,1083 @@
+[
+  {
+    "name": "bus_engine",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/bus_engine.wav",
+    "fileSize": 88244
+  },
+  {
+    "name": "car_engine",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/car_engine.wav",
+    "fileSize": 97064
+  },
+  {
+    "name": "dial_tone",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/dial_tone.wav",
+    "fileSize": 14156
+  },
+  {
+    "name": "call_dad_1_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_dad_1_hero.mp3",
+    "fileSize": 29180
+  },
+  {
+    "name": "call_dad_2_dad",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_dad_2_dad.mp3",
+    "fileSize": 62444
+  },
+  {
+    "name": "call_dad_3_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_dad_3_hero.mp3",
+    "fileSize": 29612
+  },
+  {
+    "name": "call_dad_4_dad",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_dad_4_dad.mp3",
+    "fileSize": 33788
+  },
+  {
+    "name": "call_mom_1_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_mom_1_hero.mp3",
+    "fileSize": 38396
+  },
+  {
+    "name": "call_mom_2_mom",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_mom_2_mom.mp3",
+    "fileSize": 27020
+  },
+  {
+    "name": "call_mom_3_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_mom_3_hero.mp3",
+    "fileSize": 30332
+  },
+  {
+    "name": "call_mom_4_mom",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_mom_4_mom.mp3",
+    "fileSize": 58556
+  },
+  {
+    "name": "call_mom_5_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_mom_5_hero.mp3",
+    "fileSize": 19100
+  },
+  {
+    "name": "call_rahul_1_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_1_hero.mp3",
+    "fileSize": 21980
+  },
+  {
+    "name": "call_rahul_2_rahul",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_2_rahul.mp3",
+    "fileSize": 12620
+  },
+  {
+    "name": "call_rahul_3_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_3_hero.mp3",
+    "fileSize": 27740
+  },
+  {
+    "name": "call_rahul_4_rahul",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_4_rahul.mp3",
+    "fileSize": 32636
+  },
+  {
+    "name": "call_rahul_5_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_5_hero.mp3",
+    "fileSize": 28460
+  },
+  {
+    "name": "call_rahul_6_rahul",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_6_rahul.mp3",
+    "fileSize": 15212
+  },
+  {
+    "name": "call_rahul_alt_hero",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_alt_hero.mp3",
+    "fileSize": 32636
+  },
+  {
+    "name": "call_rahul_alt_rahul",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/call_rahul_alt_rahul.mp3",
+    "fileSize": 62300
+  },
+  {
+    "name": "durations",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/durations.json",
+    "fileSize": 1036
+  },
+  {
+    "name": "hero_alley",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_alley.mp3",
+    "fileSize": 28460
+  },
+  {
+    "name": "hero_barrier",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_barrier.mp3",
+    "fileSize": 32204
+  },
+  {
+    "name": "hero_battery_dead",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_battery_dead.mp3",
+    "fileSize": 38108
+  },
+  {
+    "name": "hero_directions",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_directions.mp3",
+    "fileSize": 21116
+  },
+  {
+    "name": "hero_home",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_home.mp3",
+    "fileSize": 27308
+  },
+  {
+    "name": "hero_intro_1",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_intro_1.mp3",
+    "fileSize": 23132
+  },
+  {
+    "name": "hero_intro_2",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_intro_2.mp3",
+    "fileSize": 25580
+  },
+  {
+    "name": "hero_intro_3",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_intro_3.mp3",
+    "fileSize": 28460
+  },
+  {
+    "name": "hero_intro_4",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_intro_4.mp3",
+    "fileSize": 38252
+  },
+  {
+    "name": "hero_kiosk",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_kiosk.mp3",
+    "fileSize": 30620
+  },
+  {
+    "name": "hero_loc_pharmacy",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_loc_pharmacy.mp3",
+    "fileSize": 34508
+  },
+  {
+    "name": "hero_loc_tea",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_loc_tea.mp3",
+    "fileSize": 26588
+  },
+  {
+    "name": "hero_low_battery",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_low_battery.mp3",
+    "fileSize": 28172
+  },
+  {
+    "name": "hero_missed_bus",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_missed_bus.mp3",
+    "fileSize": 26300
+  },
+  {
+    "name": "hero_open_map",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/hero_open_map.mp3",
+    "fileSize": 20828
+  },
+  {
+    "name": "npc_bus_1",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/npc_bus_1.mp3",
+    "fileSize": 47612
+  },
+  {
+    "name": "npc_kiosk_1",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/npc_kiosk_1.mp3",
+    "fileSize": 47324
+  },
+  {
+    "name": "npc_pedestrian_1",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/npc_pedestrian_1.mp3",
+    "fileSize": 43292
+  },
+  {
+    "name": "npc_pharmacy_1",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/npc_pharmacy_1.mp3",
+    "fileSize": 55388
+  },
+  {
+    "name": "npc_tea_1",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/npc_tea_1.mp3",
+    "fileSize": 50780
+  },
+  {
+    "name": "npc_tea_barrier",
+    "author": "Kokoro-82M (Apache-2.0) / THE LAST 10% script",
+    "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "license": "Apache-2.0",
+    "localPath": "public/assets/audio/dialogue/npc_tea_barrier.mp3",
+    "fileSize": 49196
+  },
+  {
+    "name": "footstep",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/footstep.wav",
+    "fileSize": 9746
+  },
+  {
+    "name": "horn",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/horn.wav",
+    "fileSize": 26504
+  },
+  {
+    "name": "moto_engine",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/moto_engine.wav",
+    "fileSize": 79424
+  },
+  {
+    "name": "notification",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/notification.wav",
+    "fileSize": 22976
+  },
+  {
+    "name": "rain",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/rain.wav",
+    "fileSize": 176444
+  },
+  {
+    "name": "ringback",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/ringback.wav",
+    "fileSize": 70604
+  },
+  {
+    "name": "shutdown",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/shutdown.wav",
+    "fileSize": 41938
+  },
+  {
+    "name": "tea_ambience",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/tea_ambience.wav",
+    "fileSize": 132344
+  },
+  {
+    "name": "traffic",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/traffic.wav",
+    "fileSize": 220544
+  },
+  {
+    "name": "vibration",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/vibration.wav",
+    "fileSize": 15478
+  },
+  {
+    "name": "wet_tire",
+    "author": "THE LAST 10% project",
+    "sourceUrl": "./scripts/audio_assets.py",
+    "license": "MIT",
+    "localPath": "public/assets/audio/wet_tire.wav",
+    "fileSize": 105884
+  },
+  {
+    "assetId": "shanghai_bund",
+    "name": "Shanghai Bund",
+    "author": "Greg Zaal",
+    "sourceUrl": "https://polyhaven.com/a/shanghai_bund",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/hdri/shanghai_bund.hdr",
+    "fileSize": 1640377
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/model.gltf",
+    "fileSize": 7432
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+    "fileSize": 202452
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_1k.jpg",
+    "fileSize": 211475
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_1k.jpg",
+    "fileSize": 146379
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+    "fileSize": 111115
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+    "fileSize": 69022
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+    "fileSize": 86517
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+    "fileSize": 239461
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+    "fileSize": 133277
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+    "fileSize": 123277
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+    "fileSize": 186856
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+    "fileSize": 135921
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+    "fileSize": 111739
+  },
+  {
+    "assetId": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "author": "James Ray Cock",
+    "sourceUrl": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+    "fileSize": 174046
+  },
+  {
+    "assetId": "plastic_crate_01",
+    "name": "Plastic Crate 01",
+    "author": "PierreB3D",
+    "sourceUrl": "https://polyhaven.com/a/plastic_crate_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_crate_01/model.gltf",
+    "fileSize": 2793
+  },
+  {
+    "assetId": "plastic_crate_01",
+    "name": "Plastic Crate 01",
+    "author": "PierreB3D",
+    "sourceUrl": "https://polyhaven.com/a/plastic_crate_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_crate_01/plastic_crate_01.bin",
+    "fileSize": 789920
+  },
+  {
+    "assetId": "plastic_crate_01",
+    "name": "Plastic Crate 01",
+    "author": "PierreB3D",
+    "sourceUrl": "https://polyhaven.com/a/plastic_crate_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_crate_01/textures/plastic_crate_01_arm_1k.jpg",
+    "fileSize": 272534
+  },
+  {
+    "assetId": "plastic_crate_01",
+    "name": "Plastic Crate 01",
+    "author": "PierreB3D",
+    "sourceUrl": "https://polyhaven.com/a/plastic_crate_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_crate_01/textures/plastic_crate_01_diff_1k.jpg",
+    "fileSize": 108607
+  },
+  {
+    "assetId": "plastic_crate_01",
+    "name": "Plastic Crate 01",
+    "author": "PierreB3D",
+    "sourceUrl": "https://polyhaven.com/a/plastic_crate_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_crate_01/textures/plastic_crate_01_nor_gl_1k.jpg",
+    "fileSize": 269603
+  },
+  {
+    "assetId": "plastic_monobloc_chair_01",
+    "name": "Plastic Monobloc Chair 01",
+    "author": "Kuutti Siitonen",
+    "sourceUrl": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_monobloc_chair_01/model.gltf",
+    "fileSize": 2892
+  },
+  {
+    "assetId": "plastic_monobloc_chair_01",
+    "name": "Plastic Monobloc Chair 01",
+    "author": "Kuutti Siitonen",
+    "sourceUrl": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_monobloc_chair_01/plastic_monobloc_chair_01.bin",
+    "fileSize": 124808
+  },
+  {
+    "assetId": "plastic_monobloc_chair_01",
+    "name": "Plastic Monobloc Chair 01",
+    "author": "Kuutti Siitonen",
+    "sourceUrl": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_monobloc_chair_01/textures/plastic_monobloc_chair_01_arm_1k.jpg",
+    "fileSize": 156970
+  },
+  {
+    "assetId": "plastic_monobloc_chair_01",
+    "name": "Plastic Monobloc Chair 01",
+    "author": "Kuutti Siitonen",
+    "sourceUrl": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_monobloc_chair_01/textures/plastic_monobloc_chair_01_diff_1k.jpg",
+    "fileSize": 156453
+  },
+  {
+    "assetId": "plastic_monobloc_chair_01",
+    "name": "Plastic Monobloc Chair 01",
+    "author": "Kuutti Siitonen",
+    "sourceUrl": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/plastic_monobloc_chair_01/textures/plastic_monobloc_chair_01_nor_gl_1k.jpg",
+    "fileSize": 149570
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/model.gltf",
+    "fileSize": 4844
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/potted_plant_01.bin",
+    "fileSize": 622184
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/textures/potted_plant_01_leaves_diff_1k.jpg",
+    "fileSize": 121134
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/textures/potted_plant_01_leaves_nor_gl_1k.jpg",
+    "fileSize": 167892
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/textures/potted_plant_01_leaves_rough_1k.jpg",
+    "fileSize": 90730
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/textures/potted_plant_01_pot_diff_1k.jpg",
+    "fileSize": 199003
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/textures/potted_plant_01_pot_nor_gl_1k.jpg",
+    "fileSize": 189648
+  },
+  {
+    "assetId": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "author": "Rico Cilliers",
+    "sourceUrl": "https://polyhaven.com/a/potted_plant_01",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/potted_plant_01/textures/potted_plant_01_pot_rough_1k.jpg",
+    "fileSize": 171676
+  },
+  {
+    "assetId": "rollershutter_door",
+    "name": "Rollershutter Door",
+    "author": "MP",
+    "sourceUrl": "https://polyhaven.com/a/rollershutter_door",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/rollershutter_door/model.gltf",
+    "fileSize": 5378
+  },
+  {
+    "assetId": "rollershutter_door",
+    "name": "Rollershutter Door",
+    "author": "MP",
+    "sourceUrl": "https://polyhaven.com/a/rollershutter_door",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/rollershutter_door/rollershutter_door.bin",
+    "fileSize": 46192
+  },
+  {
+    "assetId": "rollershutter_door",
+    "name": "Rollershutter Door",
+    "author": "MP",
+    "sourceUrl": "https://polyhaven.com/a/rollershutter_door",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/rollershutter_door/textures/rollershutter_door_arm_1k.jpg",
+    "fileSize": 146546
+  },
+  {
+    "assetId": "rollershutter_door",
+    "name": "Rollershutter Door",
+    "author": "MP",
+    "sourceUrl": "https://polyhaven.com/a/rollershutter_door",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/rollershutter_door/textures/rollershutter_door_diff_1k.jpg",
+    "fileSize": 165603
+  },
+  {
+    "assetId": "rollershutter_door",
+    "name": "Rollershutter Door",
+    "author": "MP",
+    "sourceUrl": "https://polyhaven.com/a/rollershutter_door",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/rollershutter_door/textures/rollershutter_door_graffiti_diff_1k.jpg",
+    "fileSize": 203853
+  },
+  {
+    "assetId": "rollershutter_door",
+    "name": "Rollershutter Door",
+    "author": "MP",
+    "sourceUrl": "https://polyhaven.com/a/rollershutter_door",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/rollershutter_door/textures/rollershutter_door_nor_gl_1k.jpg",
+    "fileSize": 99306
+  },
+  {
+    "assetId": "vehicle_colormap",
+    "name": "Kenney Car Kit - Texture",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/Textures/colormap.png",
+    "fileSize": 12371
+  },
+  {
+    "assetId": "vehicle_bus",
+    "name": "City Bus",
+    "author": "Poly by Google",
+    "sourceUrl": "https://poly.pizza/m/4CPpvEmrMoF",
+    "license": "CC-BY-3.0",
+    "localPath": "public/assets/models/vehicles/bus.glb",
+    "fileSize": 46072
+  },
+  {
+    "assetId": "vehicle_delivery",
+    "name": "Kenney Car Kit - Delivery Van",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/delivery.glb",
+    "fileSize": 240264
+  },
+  {
+    "assetId": "vehicle_hatchback-sports",
+    "name": "Kenney Car Kit - Hatchback",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/hatchback-sports.glb",
+    "fileSize": 197804
+  },
+  {
+    "assetId": "vehicle_colormap",
+    "name": "Kenney Racing Kit - Texture",
+    "author": "Kenney",
+    "sourceUrl": "https://github.com/KenneyNL/Starter-Kit-Racing",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/racing/Textures/colormap.png",
+    "fileSize": 10219
+  },
+  {
+    "assetId": "vehicle_motorcycle",
+    "name": "Kenney Racing Kit - Motorcycle",
+    "author": "Kenney",
+    "sourceUrl": "https://github.com/KenneyNL/Starter-Kit-Racing",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/racing/motorcycle.glb",
+    "fileSize": 97172
+  },
+  {
+    "assetId": "vehicle_scooter",
+    "name": "Vespa Scooter",
+    "author": "Jasmine Roberts",
+    "sourceUrl": "https://poly.pizza/m/blGLclvvdEM",
+    "license": "CC-BY-3.0",
+    "localPath": "public/assets/models/vehicles/scooter.glb",
+    "fileSize": 89624
+  },
+  {
+    "assetId": "vehicle_sedan-sports",
+    "name": "Kenney Car Kit - Sports Sedan",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/sedan-sports.glb",
+    "fileSize": 177676
+  },
+  {
+    "assetId": "vehicle_sedan",
+    "name": "Kenney Car Kit - Sedan",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/sedan.glb",
+    "fileSize": 172216
+  },
+  {
+    "assetId": "vehicle_suv-luxury",
+    "name": "Kenney Car Kit - Luxury SUV",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/suv-luxury.glb",
+    "fileSize": 175908
+  },
+  {
+    "assetId": "vehicle_suv",
+    "name": "Kenney Car Kit - SUV",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/suv.glb",
+    "fileSize": 207572
+  },
+  {
+    "assetId": "vehicle_taxi",
+    "name": "Kenney Car Kit - Taxi",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/taxi.glb",
+    "fileSize": 175608
+  },
+  {
+    "assetId": "vehicle_van",
+    "name": "Kenney Car Kit - Van",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/van.glb",
+    "fileSize": 175664
+  },
+  {
+    "assetId": "vehicle_wheel-default",
+    "name": "Kenney Car Kit - Wheel",
+    "author": "Kenney",
+    "sourceUrl": "https://opengameart.org/content/car-kit",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vehicles/wheel-default.glb",
+    "fileSize": 26820
+  },
+  {
+    "assetId": "vintage_electric_kettle",
+    "name": "Vintage Electric Kettle",
+    "author": "SV Garip",
+    "sourceUrl": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vintage_electric_kettle/model.gltf",
+    "fileSize": 4801
+  },
+  {
+    "assetId": "vintage_electric_kettle",
+    "name": "Vintage Electric Kettle",
+    "author": "SV Garip",
+    "sourceUrl": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vintage_electric_kettle/textures/vintage_electric_kettle_arm_1k.jpg",
+    "fileSize": 202125
+  },
+  {
+    "assetId": "vintage_electric_kettle",
+    "name": "Vintage Electric Kettle",
+    "author": "SV Garip",
+    "sourceUrl": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vintage_electric_kettle/textures/vintage_electric_kettle_diff_1k.jpg",
+    "fileSize": 177400
+  },
+  {
+    "assetId": "vintage_electric_kettle",
+    "name": "Vintage Electric Kettle",
+    "author": "SV Garip",
+    "sourceUrl": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vintage_electric_kettle/textures/vintage_electric_kettle_nor_gl_1k.jpg",
+    "fileSize": 151236
+  },
+  {
+    "assetId": "vintage_electric_kettle",
+    "name": "Vintage Electric Kettle",
+    "author": "SV Garip",
+    "sourceUrl": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/models/vintage_electric_kettle/vintage_electric_kettle.bin",
+    "fileSize": 416612
+  },
+  {
+    "assetId": "asphalt_04",
+    "name": "Asphalt 04",
+    "author": "Jenelle van Heerden, Sergej Majboroda",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_04",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/asphalt_04/Diffuse.jpg",
+    "fileSize": 1454502
+  },
+  {
+    "assetId": "asphalt_04",
+    "name": "Asphalt 04",
+    "author": "Jenelle van Heerden, Sergej Majboroda",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_04",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/asphalt_04/arm.jpg",
+    "fileSize": 361149
+  },
+  {
+    "assetId": "asphalt_04",
+    "name": "Asphalt 04",
+    "author": "Jenelle van Heerden, Sergej Majboroda",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_04",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/asphalt_04/nor_gl.jpg",
+    "fileSize": 1213749
+  },
+  {
+    "assetId": "brick_wall_001",
+    "name": "Brick Wall 001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/brick_wall_001/Diffuse.jpg",
+    "fileSize": 234653
+  },
+  {
+    "assetId": "brick_wall_001",
+    "name": "Brick Wall 001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/brick_wall_001/arm.jpg",
+    "fileSize": 117535
+  },
+  {
+    "assetId": "brick_wall_001",
+    "name": "Brick Wall 001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/brick_wall_001/nor_gl.jpg",
+    "fileSize": 282971
+  },
+  {
+    "assetId": "concrete_floor_02",
+    "name": "Concrete Floor 02",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/concrete_floor_02",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/concrete_floor_02/Diffuse.jpg",
+    "fileSize": 419626
+  },
+  {
+    "assetId": "concrete_floor_02",
+    "name": "Concrete Floor 02",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/concrete_floor_02",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/concrete_floor_02/arm.jpg",
+    "fileSize": 135438
+  },
+  {
+    "assetId": "concrete_floor_02",
+    "name": "Concrete Floor 02",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/concrete_floor_02",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/concrete_floor_02/nor_gl.jpg",
+    "fileSize": 177615
+  },
+  {
+    "assetId": "plastered_wall_04",
+    "name": "Plastered Wall 04",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/plastered_wall_04",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/plastered_wall_04/Diffuse.jpg",
+    "fileSize": 25575
+  },
+  {
+    "assetId": "plastered_wall_04",
+    "name": "Plastered Wall 04",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/plastered_wall_04",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/plastered_wall_04/arm.jpg",
+    "fileSize": 13903
+  },
+  {
+    "assetId": "plastered_wall_04",
+    "name": "Plastered Wall 04",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/plastered_wall_04",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/plastered_wall_04/nor_gl.jpg",
+    "fileSize": 38120
+  },
+  {
+    "assetId": "rusty_metal_02",
+    "name": "Rusty Metal 02",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/rusty_metal_02",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/rusty_metal_02/Diffuse.jpg",
+    "fileSize": 213273
+  },
+  {
+    "assetId": "rusty_metal_02",
+    "name": "Rusty Metal 02",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/rusty_metal_02",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/rusty_metal_02/arm.jpg",
+    "fileSize": 144615
+  },
+  {
+    "assetId": "rusty_metal_02",
+    "name": "Rusty Metal 02",
+    "author": "Rob Tuytel",
+    "sourceUrl": "https://polyhaven.com/a/rusty_metal_02",
+    "license": "CC0-1.0",
+    "localPath": "public/assets/textures/rusty_metal_02/nor_gl.jpg",
+    "fileSize": 111225
+  }
+]

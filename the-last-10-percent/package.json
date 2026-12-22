@@ -1,0 +1,25 @@
+{
+  "name": "the-last-10-percent",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm run build && vite preview --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "assets": "python scripts/acquire.py",
+    "test": "node --experimental-transform-types --test scripts/world.test.mjs scripts/game.test.mjs scripts/traffic.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "A first-person night walk through Shanti Nagar",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^7.3.8"
+  },
+  "type": "module",
+  "private": true
+}
